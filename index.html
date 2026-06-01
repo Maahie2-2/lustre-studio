@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lustrstudio — 100% Custom Web Design & SEO</title>
+    <meta name="description" content="Lustre Studio builds premium, 100% custom, conversion-focused websites engineered to rank higher. Tailored for E-commerce, services, cannabis, lifestyle, and creative brands.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        /* Unique Hero & Canvas Page Specifics */
+        #canvas-container {
+            position: fixed;
+            inset: 0;
+            z-index: 0;
+            pointer-events: none;
+        }
+        canvas { display: block; }
+
+        .vignette {
+            position: fixed;
+            inset: 0;
+            background: radial-gradient(ellipse at center, transparent 40%, rgba(0,0,0,0.8) 100%);
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            text-align: left;
+        }
+
+        .hero-content {
+            max-width: 650px;
+            margin-left: 0;
+        }
+
+        .hero .container {
+            margin-left: 0;
+            padding-left: 8%;
+        }
+
+        .hero-label {
+            font-size: 0.65rem;
+            letter-spacing: 0.35em;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            margin-bottom: 1.5rem;
+            display: block;
+        }
+
+        .hero h1 {
+            font-size: clamp(2rem, 4vw, 3.5rem);
+            font-weight: 600;
+            line-height: 1.15;
+            margin-bottom: 1.5rem;
+            letter-spacing: -0.01em;
+        }
+
+        .hero p {
+            font-size: 1rem;
+            font-weight: 300;
+            color: var(--text-muted);
+            line-height: 1.7;
+            margin-bottom: 3rem;
+        }
+
+        .hero-cta {
+            display: inline-block;
+            font-size: 0.65rem;
+            letter-spacing: 0.25em;
+            text-transform: uppercase;
+            color: white;
+            text-decoration: none;
+            border-bottom: 1px solid rgba(255,255,255,0.3);
+            padding-bottom: 0.5rem;
+            transition: all 0.3s var(--transition);
+        }
+        .hero-cta:hover { 
+            border-color: white;
+            padding-left: 10px;
+        }
+
+        .stats-grid {
+            display: flex;
+            gap: 3rem;
+            margin-top: 3.5rem;
+        }
+        .stat-num {
+            display: block;
+            font-size: 1.6rem;
+            font-weight: 600;
+            margin-bottom: 0.3rem;
+        }
+        .stat-label {
+            font-size: 0.6rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            color: var(--text-muted);
+        }
+
+        @media (max-width: 1024px) {
+            .hero { padding-top: 5rem; }
+            .hero-content { max-width: 100%; }
+            .hero .container { padding-left: 5%; }
+            .stats-grid { gap: 2rem; }
+            .stat-num { font-size: 1.4rem; }
+        }
+    </style>
+</head>
+<body>
+
+<div id="canvas-container"></div>
+<div class="vignette"></div>
+
+<nav>
+    <div class="nav-links left">
+        <a href="work.html">Work</a>
+        <a href="services.html">Services</a>
+    </div>
+
+    <a href="index.html" class="logo">lustrstudio</a>
+
+    <div class="nav-links right">
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="btn btn-nav-desktop" style="font-size: 0.65rem; padding: 0.8rem 1.4rem;">Inquire</a>
+    </div>
+
+    <div class="menu-toggle" id="menuToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-close" id="mobileClose"><i class="ri-close-line"></i></div>
+    <a href="work.html">Work</a>
+    <a href="services.html">Services</a>
+    <a href="index.html" class="logo" style="font-size: 1.5rem; margin: 1rem 0;">lustrstudio</a>
+    <a href="contact.html">Contact</a>
+    <a href="contact.html" style="color: #fff;">Inquire</a>
+</div>
+
+<section class="hero">
+    <div class="container">
+        <div class="hero-content">
+            <span class="hero-label" data-reveal>100% Custom Digital Spaces · Est. 2025</span>
+            <h1 data-reveal>100% Custom design.<br>Built to rank higher.</h1>
+            <p data-reveal>We design premium digital flagship experiences for e-commerce, lifestyle, services, cannabis, and beyond. Not just photographers—we are made for all industries.</p>
+            
+            <a href="work.html" class="hero-cta" data-reveal>Explore The Archive &rarr;</a>
+            
+            <div class="stats-grid" data-reveal>
+                <div class="stat">
+                    <span class="stat-num">100%</span>
+                    <span class="stat-label">Bespoke Design</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-num">SEO</span>
+                    <span class="stat-label">Rank Higher</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="transformation-showcase">
+    <div class="container">
+        <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 8rem;">
+            <div>
+                <span class="hero-label" data-reveal>The Evolution</span>
+                <h2 style="font-size: clamp(2.5rem, 5vw, 4rem);" data-reveal>Transformation<br>Showcase</h2>
+            </div>
+            <a href="work.html" style="text-transform: uppercase; letter-spacing: 0.25em; font-size: 0.8rem; color: var(--text-muted); text-decoration: none; margin-bottom: 1rem;" data-reveal>Archive &rarr;</a>
+        </div>
+
+        <div class="transformation-grid">
+            <!-- Project 1 -->
+            <div class="transformation-item" id="trans-1" data-reveal>
+                <div class="trans-comparison">
+                    <div class="trans-side before">
+                        <span class="trans-label">BEFORE</span>
+                        <video src="https://res.cloudinary.com/dt4nfkb5u/video/upload/v1776970208/Photo_booth_website_before_knyyqx.mp4" autoplay muted loop playsinline></video>
+                    </div>
+                    <div class="trans-side after">
+                        <span class="trans-label">AFTER</span>
+                        <video src="https://res.cloudinary.com/dt4nfkb5u/video/upload/v1776970246/Photo_Booth_Website_After_wsojrm.mp4" autoplay muted loop playsinline></video>
+                    </div>
+                </div>
+                <div class="trans-meta">
+                    <div class="trans-info">
+                        <h3>Photo Booth Service</h3>
+                        <p>Branding & Conversion Architecture</p>
+                    </div>
+                    <div class="trans-outcome">
+                        <span class="outcome-label">Outcome</span>
+                        <div class="outcome-list">
+                            <span>more inquiries</span>
+                            <span>clear booking flow</span>
+                            <span>premium positioning</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="trans-next">
+                    <a href="#trans-2"><i class="ri-arrow-down-line"></i></a>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="transformation-item" id="trans-2" data-reveal>
+                <div class="trans-comparison">
+                    <div class="trans-side before">
+                        <span class="trans-label">BEFORE</span>
+                        <video src="https://res.cloudinary.com/dt4nfkb5u/video/upload/v1777029169/Recording_2026-04-24_161024_rp9jte.mp4" autoplay muted loop playsinline></video>
+                    </div>
+                    <div class="trans-side after">
+                        <span class="trans-label">AFTER</span>
+                        <video src="https://res.cloudinary.com/dt4nfkb5u/video/upload/v1777029246/Recording_2026-04-24_160536_ro6nup.mp4" autoplay muted loop playsinline></video>
+                    </div>
+                </div>
+                <div class="trans-meta">
+                    <div class="trans-info">
+                        <h3>Golden Glow Photography</h3>
+                        <p>Visual Narrative & UX Refinement</p>
+                    </div>
+                    <div class="trans-outcome">
+                        <span class="outcome-label">Outcome</span>
+                        <div class="outcome-list">
+                            <span>premium brand feel</span>
+                            <span>high-impact visual story</span>
+                            <span>increased trust & conversions</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="process-section">
+    <div class="container">
+        <span class="hero-label" data-reveal>The Methodology</span>
+        <h2 style="font-size: clamp(2.5rem, 5vw, 4rem); margin-bottom: 2rem;" data-reveal>From Vision<br>to Launch</h2>
+        
+        <div class="process-grid">
+            <div class="process-step" data-reveal>
+                <span class="step-num">Step 01</span>
+                <h3>Discovery</h3>
+                <p>We dive deep into your brand, your audience, and your goals. We define the strategy before we touch a single pixel.</p>
+            </div>
+            <div class="process-step" data-reveal>
+                <span class="step-num">Step 02</span>
+                <h3>Build</h3>
+                <p>Architecture meets aesthetics. We build a high-performance digital home that mirrors the luxury of your craft.</p>
+            </div>
+            <div class="process-step" data-reveal>
+                <span class="step-num">Step 03</span>
+                <h3>Launch</h3>
+                <p>The final polish. We optimize every detail for performance, SEO, and conversion before your new site goes live.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<section class="value-stack-sticky">
+    <div class="container">
+        <div style="margin-bottom: 8rem; position: sticky; top: 15vh; z-index: 5;">
+            <span class="hero-label" data-reveal>Capabilities</span>
+            <h2 style="font-size: clamp(2.5rem, 5vw, 4rem);" data-reveal>The Concrete<br>Value Stack</h2>
+        </div>
+        
+        <div class="sticky-cards-list">
+            <div class="sticky-card" style="--index: 1;">
+                <div class="card-content">
+                    <div class="value-icon"><i class="ri-palette-line"></i></div>
+                    <h3>100% Custom Design</h3>
+                    <p>No cookie-cutter templates. We build bespoke layouts completely from scratch to reflect your exact brand identity and stand out in crowded markets.</p>
+                </div>
+            </div>
+            
+            <div class="sticky-card" style="--index: 2;">
+                <div class="card-content">
+                    <div class="value-icon"><i class="ri-search-eye-line"></i></div>
+                    <h3>SEO to Rank Higher</h3>
+                    <p>Search engine prominence is baked into our foundation. From semantic code structures to rapid page speeds, we ensure your brand gets discovered on search engines.</p>
+                </div>
+            </div>
+            
+            <div class="sticky-card" style="--index: 3;">
+                <div class="card-content">
+                    <div class="value-icon"><i class="ri-global-line"></i></div>
+                    <h3>Made For All Industries</h3>
+                    <p>Whether you're in e-commerce, premium services, lifestyle, or the cannabis space, we design to align with your specific industry standard and audience expectations.</p>
+                </div>
+            </div>
+            
+            <div class="sticky-card" style="--index: 4;">
+                <div class="card-content">
+                    <div class="value-icon"><i class="ri-smartphone-line"></i></div>
+                    <h3>Mobile Optimization</h3>
+                    <p>Flawless desktop, tablet, and mobile experiences. Fast-loading, immersive responsiveness because your clients search and buy on the go.</p>
+                </div>
+            </div>
+            
+            <div class="sticky-card" style="--index: 5;">
+                <div class="card-content">
+                    <div class="value-icon"><i class="ri-shopping-cart-2-line"></i></div>
+                    <h3>Conversion Architecture</h3>
+                    <p>Clear booking flows and strategic user paths that lead visitors effortlessly from landing to purchasing. We build for revenue, not just clicks.</p>
+                </div>
+            </div>
+            
+            <div class="sticky-card" style="--index: 6; background: var(--text); color: var(--bg);">
+                <div class="card-content">
+                    <div class="value-icon" style="color: var(--bg);"><i class="ri-arrow-right-up-line"></i></div>
+                    <h3 style="color: var(--bg);">Launch Ready</h3>
+                    <p style="color: rgba(0,0,0,0.6);">From server setup to domain mapping and final SEO indexing sweep—we take care of all the tech, so you can focus on running your business.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="testimonials-section">
+    <div class="container">
+        <span class="hero-label" data-reveal>Client Stories</span>
+        <h2 style="font-size: clamp(2.5rem, 5vw, 4rem); margin-bottom: 6rem;" data-reveal>Proof of<br>Performance</h2>
+
+        <div class="testimonials-grid">
+            <div class="testimonial-card" data-reveal>
+                <p class="testimonial-quote">"Within the first week of launching our custom e-commerce storefront, our conversion rate doubled. The SEO strategy immediately drove high-intent search traffic we were previously paying thousands in ads to get. It looks and feels like a luxury flagship store."</p>
+                <div class="testimonial-author">
+                    <span class="author-name">Samantha</span>
+                    <span class="author-meta">Founder · Mirrored Mementos (E-Commerce & Lifestyle)</span>
+                </div>
+            </div>
+            
+            <div class="testimonial-card" data-reveal>
+                <p class="testimonial-quote">"I was sending potential clients to a basic template and felt embarrassed. Lustrstudio built us a 100% custom digital hub that ranks page-one on Google for our keywords. The new service booking flow paid for itself within days."</p>
+                <div class="testimonial-author">
+                    <span class="author-name">Jordan</span>
+                    <span class="author-meta">CEO · Cultivate & Co (Service & Cannabis)</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<section class="cta-section">
+    <div class="container">
+        <div class="pricing-teaser" data-reveal>
+            <span class="hero-label">The Investment</span>
+            <h2 style="font-size: clamp(2.5rem, 5vw, 4rem); margin-bottom: 4rem;">Select Your Tier</h2>
+            
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <span class="package-name">Visibility</span>
+                    <span class="package-price">$1.5k <span>/ project</span></span>
+                    <ul class="package-features">
+                        <li><i class="ri-check-line"></i> 100% Custom 5-Page Site</li>
+                        <li><i class="ri-check-line"></i> Advanced Mobile Optimization</li>
+                        <li><i class="ri-check-line"></i> Core SEO & Keyword Setup</li>
+                        <li><i class="ri-check-line"></i> 2-Week Launch</li>
+                    </ul>
+                </div>
+                
+                <div class="pricing-card featured">
+                    <span class="package-name">Authority</span>
+                    <span class="package-price">$2.5k <span>/ project</span></span>
+                    <ul class="package-features">
+                        <li><i class="ri-check-line"></i> Premium Custom Visual Layout</li>
+                        <li><i class="ri-check-line"></i> E-Commerce & Service Platform</li>
+                        <li><i class="ri-check-line"></i> Booking & Checkout Flow Audit</li>
+                        <li><i class="ri-check-line"></i> Advanced SEO (Rank Higher)</li>
+                    </ul>
+                </div>
+                
+                <div class="pricing-card">
+                    <span class="package-name">Expansion</span>
+                    <span class="package-price">$5k+ <span>/ project</span></span>
+                    <ul class="package-features">
+                        <li><i class="ri-check-line"></i> Full Brand Identity & Assets</li>
+                        <li><i class="ri-check-line"></i> Multi-Market SEO Campaigns</li>
+                        <li><i class="ri-check-line"></i> Custom E-Commerce Engine</li>
+                        <li><i class="ri-check-line"></i> Ongoing Search Ranking Strategy</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="conversion-box" data-reveal style="margin-top: 10rem;">
+            <h2 style="font-size: clamp(2rem, 4vw, 3.5rem); margin-bottom: 2rem;">Ready to elevate?</h2>
+            <p style="margin-bottom: 3rem; color: var(--text-muted); max-width: 600px; margin-left: auto; margin-right: auto;">Currently booking projects for Q3 2026. Let's build your digital home.</p>
+            <a href="contact.html" class="btn" style="font-size: 0.8rem; padding: 1.2rem 3rem;">Start Your Project</a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <a href="index.html" class="logo">lustrstudio</a>
+        <p>100% custom websites that rank higher and turn attention into revenue.</p>
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="work.html">Work</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <div class="copyright">
+            &copy; 2026 lustrstudio &mdash; launch q3
+        </div>
+    </div>
+</footer>
+
+<!-- Three.js -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function() {
+
+    const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.setSize(window.innerWidth, window.innerHeight);
+    renderer.setClearColor(0x000000, 0);
+    document.getElementById('canvas-container').appendChild(renderer.domElement);
+
+    const scene = new THREE.Scene();
+    const camera = new THREE.PerspectiveCamera(55, window.innerWidth / window.innerHeight, 0.1, 100);
+    camera.position.set(0, 0, 5.5);
+
+    const mouse = { x: 0, y: 0 };
+    const ease = { x: 0, y: 0 };
+
+    document.addEventListener('mousemove', e => {
+        mouse.x = (e.clientX / window.innerWidth - 0.5) * 2;
+        mouse.y = -(e.clientY / window.innerHeight - 0.5) * 2;
+    });
+
+    const icoGeo = new THREE.IcosahedronGeometry(1.6, 0);
+    icoGeo.computeVertexNormals();
+
+    const glassMat = new THREE.ShaderMaterial({
+        vertexShader: `
+            varying vec3 vNormal;
+            varying vec3 vWorldPos;
+            varying vec3 vViewDir;
+            void main() {
+                vec4 worldPos = modelMatrix * vec4(position, 1.0);
+                vNormal = normalize(mat3(transpose(inverse(modelMatrix))) * normal);
+                vViewDir = normalize(cameraPosition - worldPos.xyz);
+                gl_Position = projectionMatrix * viewMatrix * worldPos;
+            }
+        `,
+        fragmentShader: `
+            uniform float uTime;
+            varying vec3 vNormal;
+            varying vec3 vViewDir;
+            void main() {
+                float NdotV = max(dot(normalize(vNormal), normalize(vViewDir)), 0.0);
+                float fresnel = pow(1.0 - NdotV, 3.5);
+                vec3 col = vec3(0.02) + vec3(fresnel * 0.3);
+                gl_FragColor = vec4(col, 0.02 + fresnel * 0.5);
+            }
+        `,
+        uniforms: { uTime: { value: 0.0 } },
+        transparent: true,
+        side: THREE.DoubleSide,
+        depthWrite: false,
+        blending: THREE.AdditiveBlending,
+    });
+
+    const icosahedron = new THREE.Mesh(icoGeo, glassMat);
+    icosahedron.position.x = 2; 
+    scene.add(icosahedron);
+
+    const wireMat = new THREE.MeshBasicMaterial({ color: 0xffffff, wireframe: true, transparent: true, opacity: 0.02, depthWrite: false });
+    const wire = new THREE.Mesh(icoGeo, wireMat);
+    wire.position.x = 2;
+    scene.add(wire);
+
+    const coreGeo = new THREE.SphereGeometry(0.5, 32, 32);
+    const coreMat = new THREE.ShaderMaterial({
+        vertexShader: `varying vec3 vNormal; void main() { vNormal = normalize(normalMatrix * normal); gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }`,
+        fragmentShader: `uniform float uTime; varying vec3 vNormal; void main() { float rim = pow(1.0 - abs(dot(vNormal, vec3(0.0, 0.0, 1.0))), 2.0); gl_FragColor = vec4(vec3(1.0), 0.01 + rim * 0.1); }`,
+        uniforms: { uTime: { value: 0.0 } },
+        transparent: true,
+        depthWrite: false,
+        blending: THREE.AdditiveBlending,
+    });
+    const core = new THREE.Mesh(coreGeo, coreMat);
+    core.position.x = 2;
+    scene.add(core);
+
+    let t = 0;
+    const clock = new THREE.Clock();
+
+    function animate() {
+        requestAnimationFrame(animate);
+        t += clock.getDelta();
+        ease.x += (mouse.x - ease.x) * 0.04;
+        ease.y += (mouse.y - ease.y) * 0.04;
+
+        icosahedron.rotation.y = ease.x * 0.5 + t * 0.1;
+        icosahedron.rotation.x = ease.y * 0.2;
+        wire.rotation.copy(icosahedron.rotation);
+        
+        core.scale.setScalar(1 + 0.02 * Math.sin(t * 1.5));
+
+        renderer.render(scene, camera);
+    }
+    animate();
+
+    window.addEventListener('resize', () => {
+        camera.aspect = window.innerWidth / window.innerHeight;
+        camera.updateProjectionMatrix();
+        renderer.setSize(window.innerWidth, window.innerHeight);
+    });
+
+    // Mobile Menu Toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const mobileClose = document.getElementById('mobileClose');
+    
+    function closeMenu() {
+        menuToggle.classList.remove('active');
+        mobileMenu.classList.remove('active');
+        document.body.style.overflow = '';
+    }
+
+    menuToggle.addEventListener('click', () => {
+        menuToggle.classList.toggle('active');
+        mobileMenu.classList.toggle('active');
+        document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : '';
+    });
+
+    mobileClose.addEventListener('click', closeMenu);
+
+    mobileMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', closeMenu);
+    });
+
+    const observerOptions = { threshold: 0.1 };
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) entry.target.classList.add('revealed');
+        });
+    }, observerOptions);
+    document.querySelectorAll('[data-reveal]').forEach(el => observer.observe(el));
+
+})();
+</script>
+</body>
+</html>
